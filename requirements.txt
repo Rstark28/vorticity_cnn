@@ -1,6 +1,7 @@
 jax
 jax_cfd
 torch
+torchdiffeq
 matplotlib
 numpy
 openpyxl
